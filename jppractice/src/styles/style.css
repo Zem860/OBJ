@@ -1,9 +1,4 @@
-.card-custom {
-  display: flex;
-  background: linear-gradient(135deg, #fff, #fdfdfd);
-  font-size: 12px;
-}
-
+@charset "UTF-8";
 /* http://meyerweb.com/eric/tools/css/reset/ 
    v2.0 | 20110126
    License: none (public domain)
@@ -58,6 +53,64 @@ table {
   border-spacing: 0;
 }
 
+.card-custom {
+  display: flex;
+  background: linear-gradient(to right, #d0d0d0, #ffffff);
+  font-size: 12px;
+  border-radius: 12px; /* 如果要四角圓弧 */
+}
+
+.content-img-card {
+  position: relative;
+  display: inline-grid; /* 讓內部可置中，且 .text-overlay 參與文流 → 撐開容器 */
+  place-items: center;
+  border-radius: 16px;
+  overflow: hidden;
+  /* 背景圖 */
+  /* 左深右淺遮罩（可選） */
+}
+.content-img-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("https://resize-image.vocus.cc/resize?norotation=true&quality=80&url=https%3A%2F%2Fimages.vocus.cc%2F7d581f2e-67f5-408d-8340-0cd192a3d790.jpg&width=740&sign=Zd16j_PfYwCE89qx68VlqrzLBHI8TZR8RMmM1oqDxWc") center/cover no-repeat;
+  z-index: 0;
+}
+.content-img-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0));
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* 讓 overlay 參與版面、同時在背景之上 */
+.text-overlay {
+  position: relative; /* 關鍵：不要 absolute，才能撐高容器 */
+  z-index: 1;
+  color: #fff;
+  font-weight: 700;
+  font-size: 2rem;
+  /* 視覺尺寸（你要它來「取決寬度」就在這裡設定） */
+  width: 800px; /* 你要的寬 */
+  height: 250px; /* 你要的高 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hover-nav-btn {
+  background-color: #fff;
+  color: #000;
+  cursor: pointer;
+}
+.hover-nav-btn:hover {
+  background-color: #f8f9fa;
+  color: #000;
+}
+
 .header {
   position: relative;
   height: 100vh;
@@ -75,7 +128,7 @@ table {
 .header::after {
   content: "";
   position: absolute;
-  z-index: 2;
+  z-index: 0;
   top: 0;
   left: 0;
   width: 100%;
@@ -96,5 +149,13 @@ table {
 .left-section {
   background-color: white;
   margin-top: -20%;
+  z-index: 2;
+}
+
+.right-section {
+  margin-left: 2rem;
+  width: 50%;
+  margin-top: -20%;
+  padding-top: 15%;
   z-index: 2;
 }/*# sourceMappingURL=style.css.map */

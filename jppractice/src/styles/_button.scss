@@ -1,0 +1,9 @@
+.hover-nav-btn {
+  background-color: #fff;       // 預設白底
+  color: #000;                  // 字體黑色
+   cursor: pointer;
+  &:hover {
+    background-color: #f8f9fa;  // Bootstrap 的灰色背景 (淺灰)
+    color: #000;                // 字體保持黑色
+  }
+}
