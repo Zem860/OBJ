@@ -2,13 +2,13 @@
   <div class="bg-white h-100 d-flex">
     <div class="left-section">
       <div>
-        <div class="d-flex justify-content-between" >
-            <div>
-                <h3>Interview</h3>
-                <p>Lorem, ipsum.</p>
-            </div>
-          
-          <button class=" rounded-circle border border-1">
+        <div class="d-flex justify-content-between">
+          <div>
+            <h3>Interview</h3>
+            <p>Lorem, ipsum.</p>
+          </div>
+
+          <button class="rounded-circle border border-1">
             <i class="fa-solid fa-arrow-right p-3"></i>
           </button>
         </div>
@@ -29,8 +29,26 @@
         1998年、板橋のボロアパートにて誕生したD-POPSは、疾風の如く変化を続ける通信業界と共に何度も進化を遂げてきた。会社がひとりでに進化したのではない。メンバー一人ひとりの飛躍的な成長が、D-POPSを進化させてきたのだ。メンバーが成長するから会社が成長する。会社が成長するからメンバーがさらに成長する。この好循環を加速させ、日本トップクラスの成長ステージを共に創り出そう。
       </p>
       <div class="position-relative">
-        <div class="content-img-card ">
-           <div class="text-overlay" >我是無限的黑冠麻鷺</div>
+        <div class="content-img-card">
+          <div class="text-overlay">我是無限的黑冠麻鷺</div>
+        </div>
+        <div class="mt-3">
+          <h3>Message</h3>
+          <p>Lorem, ipsum dolor.</p>
+          <h3>若者がチャレンジできるステージを創る</h3>
+          <div>
+            日本に若者が自由闊達に夢を追える会社がない。<br />
+            このままでは日本の未来が終わる。<br />
+            それならば、自分で理想の会社を創ろう。<br />
+            代表がそう決断し、創業したのは若干25歳の時でした。<br />
+          </div>
+
+          <button class="rounded-3 d-flex align-items-center">
+            <p>To Message Page</p>
+            <span class="rounded-circle border border-dark border-1 p-3">
+              <i class="fa-solid fa-arrow-right"></i>
+            </span>
+          </button>
         </div>
       </div>
     </div>
