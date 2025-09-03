@@ -43,15 +43,17 @@
             代表がそう決断し、創業したのは若干25歳の時でした。<br />
           </div>
 
-          <button class="rounded-3 d-flex align-items-center">
-            <p>To Message Page</p>
-            <span class="rounded-circle border border-dark border-1 p-3">
+          <button class="rounded-3 mt-3  d-flex align-items-center">
+            <p class="me-2">To Message Page</p>
+            <span class="rounded-circle border border-dark border-1">
               <i class="fa-solid fa-arrow-right"></i>
             </span>
           </button>
         </div>
+
       </div>
     </div>
+    
   </div>
 </template>
 <script setup>
